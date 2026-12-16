@@ -24,6 +24,7 @@ We have more than 40 Slack channels. We try to keep the list of channels pruned 
 * [#canada](https://newsnerdery.slack.com/messages/canada/)
 * [#eu-conference](https://newsnerdery.slack.com/messages/eu-conference/)
 * [#la](https://newsnerdery.slack.com/messages/la/)
+* [#local-nyc](https://newsnerdery.slack.com/messages/local-nyc/)
 * [#pdx](https://newsnerdery.slack.com/messages/pdx/)
 * [#phl](https://newsnerdery.slack.com/messages/phl/)
 * [#sf](https://newsnerdery.slack.com/messages/sf/)
